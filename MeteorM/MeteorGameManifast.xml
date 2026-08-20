@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<game-config version="1" language="en">
+    <name>MeteorMahjong</name>
+    <genre>Puzzle</genre>
+    <build>1</build>
+  <text>
+    <entry key="title">MAHJONG METEOR</entry>
+    <entry key="subtitle">ROTATE THE PLANET. LET GRAVITY DO THE REST.</entry>
+    <entry key="start">START IMPACT</entry>
+    <entry key="retry">RETRY IMPACT</entry>
+    <entry key="next">NEXT METEOR</entry>
+    <entry key="complete">IMPACT CONFIRMED</entry>
+    <entry key="failed">METEOR LOST</entry>
+    <entry key="turns">TURNS</entry>
+    <entry key="landed">LANDED</entry>
+    <entry key="paused">PAUSED</entry>
+    <entry key="daily">DAILY ORBIT</entry>
+    <entry key="badges">BADGES</entry>
+    <entry key="settings">SETTINGS</entry>
+    <entry key="dismiss">CLOSE</entry>
+    <entry key="tutorialNext">CONTINUE</entry>
+    <entry key="tutorialStart">BEGIN FIRST IMPACT</entry>
+    <entry key="locked">LOCKED • CLEAR PREVIOUS METEOR</entry>
+  </text>
+
+  <worlds>
+    <world id="firstImpact" mechanic="gravity" unlockStars="0" color="#6BF2C7">
+      <title>FIRST IMPACT</title>
+      <tagline>Learn to let go</tagline>
+    </world>
+    <world id="valleys" mechanic="valley" unlockStars="12" color="#75D6F0">
+      <title>VALLEY SIGNAL</title>
+      <tagline>Every slope has a voice</tagline>
+    </world>
+    <world id="tunnels" mechanic="tunnel" unlockStars="24" color="#C285FF">
+      <title>TUNNEL BLOOM</title>
+      <tagline>The short route is underground</tagline>
+    </world>
+    <world id="meteorField" mechanic="staggeredSpawn" unlockStars="36" color="#FFC752">
+      <title>METEOR FIELD</title>
+      <tagline>Many paths, one orbit</tagline>
+    </world>
+    <world id="bouncePlanet" mechanic="bumper" unlockStars="48" color="#FF616B">
+      <title>BOUNCE ATLAS</title>
+      <tagline>Momentum is a language</tagline>
+    </world>
+    <world id="gravityStorm" mechanic="storm" unlockStars="60" color="#EB8AFA">
+      <title>GRAVITY STORM</title>
+      <tagline>The world is moving</tagline>
+    </world>
+    <world id="planetCore" mechanic="coreHole" unlockStars="72" color="#66D194">
+      <title>PLANET CORE</title>
+      <tagline>Follow the center</tagline>
+    </world>
+    <world id="meteorMaster" mechanic="combination" unlockStars="84" color="#FFFFFF">
+      <title>METEOR MASTER</title>
+      <tagline>Everything you learned</tagline>
+    </world>
+  </worlds>
+
+  <planet-mechanics>
+    <mechanic id="gravity"><name>LOGICAL GRAVITY</name><explanation>Rotate the planet to redirect the pull of gravity.</explanation></mechanic>
+    <mechanic id="valley"><name>VALLEYS</name><explanation>A shallow valley gathers tiles before the next turn.</explanation></mechanic>
+    <mechanic id="tunnel"><name>TUNNELS</name><explanation>Tunnels hide the route until a tile enters the mouth.</explanation></mechanic>
+    <mechanic id="staggeredSpawn"><name>STAGGERED SPAWN</name><explanation>Tiles arrive at different moments. Watch the sky.</explanation></mechanic>
+    <mechanic id="bumper"><name>BOUNCERS</name><explanation>Gold bumpers return energy to a drifting tile.</explanation></mechanic>
+    <mechanic id="storm"><name>GRAVITY STORM</name><explanation>Storm planets change their rhythm with every rotation.</explanation></mechanic>
+    <mechanic id="coreHole"><name>CORE HOLE</name><explanation>The center is a destination and a risk.</explanation></mechanic>
+    <mechanic id="combination"><name>COMBINATION</name><explanation>All known mechanics appear together.</explanation></mechanic>
+  </planet-mechanics>
+
+  <novel-mechanics>
+    <mechanic id="constellation" shortLabel="ORDER" tint="#FFC752"><title>CONSTELLATION ORDER</title><detail>Land the marked tiles in the constellation order.</detail></mechanic>
+    <mechanic id="escort" shortLabel="ESCORT" tint="#6BF2C7"><title>ORBITAL ESCORT</title><detail>Keep the small satellite inside the safe orbit while tiles land.</detail></mechanic>
+    <mechanic id="pulseGate" shortLabel="GATES" tint="#FF616B"><title>PULSE GATES</title><detail>A gate opens only during its bright pulse window.</detail></mechanic>
+    <mechanic id="gravityWell" shortLabel="WELLS" tint="#9173F5"><title>GRAVITY WELLS</title><detail>The violet well bends nearby trajectories toward its rim.</detail></mechanic>
+    <mechanic id="movingBarrier" shortLabel="WALLS" tint="#70CCEB"><title>MOVING BARRIERS</title><detail>A drifting wall changes the route every few seconds.</detail></mechanic>
+    <mechanic id="shardHunt" shortLabel="SHARDS" tint="#FFC24F"><title>STAR SHARDS</title><detail>Collect every loose star shard without controlling a tile.</detail></mechanic>
+    <mechanic id="pressurePlate" shortLabel="PLATES" tint="#61DB9E"><title>PRESSURE PLATES</title><detail>A landed tile can hold a plate and open a remote lane.</detail></mechanic>
+    <mechanic id="tideWindow" shortLabel="TIDES" tint="#6BBDFF"><title>TIDE WINDOWS</title><detail>The planet tide periodically favors one half of the world.</detail></mechanic>
+    <mechanic id="echoTile" shortLabel="ECHO" tint="#D485F2"><title>ECHO TRAJECTORIES</title><detail>An echo repeats the first rotation after a short delay.</detail></mechanic>
+    <mechanic id="relicTrial" shortLabel="RELIC" tint="#FFFFFF"><title>RELIC TRIAL</title><detail>A rotating relic changes the scoring rule of the orbit.</detail></mechanic>
+  </novel-mechanics>
+  
+  <chapters>
+    <chapter world="firstImpact">
+      <prologue>The archive wakes beneath a quiet sky.</prologue>
+      <promise>Learn to read gravity as a language.</promise>
+      <visualMotif>jade dust and warm brass</visualMotif>
+      <musicMood>soft pulse</musicMood>
+      <unlockLine>The first orbit is yours.</unlockLine>
+      <endOfChapter>You have given the archive its first heartbeat.</endOfChapter>
+    </chapter>
+    <chapter world="valleys">
+      <prologue>The surface folds into listening valleys.</prologue>
+      <promise>Every slope stores momentum.</promise>
+      <visualMotif>river stone and cyan grass</visualMotif>
+      <musicMood>wooden marimba</musicMood>
+      <unlockLine>Valley signals are responding.</unlockLine>
+      <endOfChapter>The valleys now point toward the hidden bloom.</endOfChapter>
+    </chapter>
+    <chapter world="tunnels">
+      <prologue>A second world lives under the first.</prologue>
+      <promise>The shortest route is rarely visible.</promise>
+      <visualMotif>violet glass and black soil</visualMotif>
+      <musicMood>hollow chimes</musicMood>
+      <unlockLine>A tunnel mouth has opened.</unlockLine>
+      <endOfChapter>The guardian leaves one door unlocked.</endOfChapter>
+    </chapter>
+    <chapter world="meteorField">
+      <prologue>The sky begins sending more than one answer.</prologue>
+      <promise>Timing can be a route.</promise>
+      <visualMotif>amber debris and copper light</visualMotif>
+      <musicMood>restless arpeggio</musicMood>
+      <unlockLine>The field is moving.</unlockLine>
+      <endOfChapter>Every meteor now has a memory of the last.</endOfChapter>
+    </chapter>
+    <chapter world="bouncePlanet">
+      <prologue>Some worlds refuse to stop moving.</prologue>
+      <promise>Momentum can be shared.</promise>
+      <visualMotif>coral springs and polished gold</visualMotif>
+      <musicMood>bright percussion</musicMood>
+      <unlockLine>The atlas learned to bounce.</unlockLine>
+      <endOfChapter>The golem bows after one perfect rebound.</endOfChapter>
+    </chapter>
+    <chapter world="gravityStorm">
+      <prologue>The horizon loses its promise.</prologue>
+      <promise>A safe direction is a resource.</promise>
+      <visualMotif>electric violet and storm blue</visualMotif>
+      <musicMood>granular synth</musicMood>
+      <unlockLine>The storm eye is visible.</unlockLine>
+      <endOfChapter>The storm reveals the shape of the core.</endOfChapter>
+    </chapter>
+    <chapter world="planetCore">
+      <prologue>The center is not empty.</prologue>
+      <promise>Risk and destination can share a point.</promise>
+      <visualMotif>living green and molten white</visualMotif>
+      <musicMood>low choir</musicMood>
+      <unlockLine>The core has answered.</unlockLine>
+      <endOfChapter>The planet remembers every landing.</endOfChapter>
+    </chapter>
+    <chapter world="meteorMaster">
+      <prologue>All routes converge on one miniature sun.</prologue>
+      <promise>Mastery is a calm sequence of choices.</promise>
+      <visualMotif>white fire and deep navy</visualMotif>
+      <musicMood>full orbit</musicMood>
+      <unlockLine>The master orbit is waiting.</unlockLine>
+      <endOfChapter>The archive is complete, but never finished.</endOfChapter>
+    </chapter>
+  </chapters>
+
+
+  <modes>
+    <mode id="constellationRush" minimumStars="6" stageCount="5">
+      <title>CONSTELLATION RUSH</title>
+      <tagline>Link the sky before time fades</tagline>
+      <detail>Targets appear in a changing constellation. Consecutive correct landings grow a score multiplier, while a wrong landing resets the chain.</detail>
+    </mode>
+    <mode id="satelliteRelay" minimumStars="18" stageCount="6">
+      <title>SATELLITE RELAY</title>
+      <tagline>Carry one fragile orbit between worlds</tagline>
+      <detail>A persistent satellite keeps its integrity between stages. Gentle routes preserve it; impacts and outer-ring travel damage it.</detail>
+    </mode>
+    <mode id="eclipseSurvival" minimumStars="36" stageCount="0">
+      <title>ECLIPSE SURVIVAL</title>
+      <tagline>Stay alive while gravity goes dark</tagline>
+      <detail>Sections of the planet periodically disappear from view. Memorize hazards during light windows and survive as the eclipse grows.</detail>
+    </mode>
+    <mode id="shardCircuit" minimumStars="12" stageCount="4">
+      <title>SHARD CIRCUIT</title>
+      <tagline>Build a route through every fragment</tagline>
+      <detail>There is no fixed target order. Your score comes from drawing the shortest continuous route through every shard.</detail>
+    </mode>
+    <mode id="zenLaboratory" minimumStars="0" stageCount="1">
+      <title>ZEN LABORATORY</title>
+      <tagline>Experiment without failure or timers</tagline>
+      <detail>Select terrain, gravity strength and tile weight. There is no failure state, so this mode is ideal for learning physics.</detail>
+    </mode>
+    <mode id="weeklyExpedition" minimumStars="45" stageCount="7">
+      <title>WEEKLY EXPEDITION</title>
+      <tagline>A seven-stage seeded planetary journey</tagline>
+      <detail>Seven deterministic stages combine mechanics from every unlocked chapter. One score is stored for the entire week.</detail>
+    </mode>
+  </modes>
+
+  <achievements>
+    <achievement id="firstImpact"><title>FIRST IMPACT</title><detail>Land your first Mahjong tile</detail></achievement>
+    <achievement id="threeStars"><title>PERFECT ORBIT</title><detail>Earn three stars on a level</detail></achievement>
+    <achievement id="cleanOrbit"><title>CLEAN ORBIT</title><detail>Complete a level without a failure</detail></achievement>
+    <achievement id="fiveInARow"><title>FIVE IN A ROW</title><detail>Complete five levels in a row</detail></achievement>
+    <achievement id="gravityStudent"><title>GRAVITY STUDENT</title><detail>Use five planet rotations</detail></achievement>
+    <achievement id="bounceMaster"><title>BOUNCE MASTER</title><detail>Trigger a bumper bounce</detail></achievement>
+    <achievement id="tunnelRunner"><title>TUNNEL RUNNER</title><detail>Clear a tunnel level</detail></achievement>
+    <achievement id="worldOne"><title>FIRST WORLD</title><detail>Clear the First Impact world</detail></achievement>
+    <achievement id="worldTwo"><title>VALLEY WALKER</title><detail>Reach the Valley Signal world</detail></achievement>
+    <achievement id="meteorMaster"><title>METEOR MASTER</title><detail>Reach 120 stars</detail></achievement>
+  </achievements>
+
+  <expanded-achievements>
+    <achievement id="ghost-author" target="1" reward="60"><title>GHOST AUTHOR</title><detail>Record a personal ghost run.</detail></achievement>
+    <achievement id="mode-tour" target="6" reward="220"><title>MODE TOUR</title><detail>Play every special mode.</detail></achievement>
+    <achievement id="shard-million" target="100" reward="180"><title>SHARD CONSTELLATION</title><detail>Collect 100 star shards.</detail></achievement>
+    <achievement id="quiet-lab" target="600" reward="140"><title>QUIET LAB</title><detail>Run a ten-minute laboratory experiment.</detail></achievement>
+    <achievement id="weekly-summit" target="1" reward="300"><title>WEEKLY SUMMIT</title><detail>Clear the weekly expedition.</detail></achievement>
+    <achievement id="combo-eight" target="8" reward="180"><title>EIGHTFOLD LINK</title><detail>Reach an eight landing combo.</detail></achievement>
+    <achievement id="archive-auditor" target="1" reward="80"><title>ARCHIVE AUDITOR</title><detail>Open the orbit lab diagnostics.</detail></achievement>
+    <achievement id="relic-collector" target="6" reward="240"><title>RELIC COLLECTOR</title><detail>Own six relics.</detail></achievement>
+  </expanded-achievements>
+
+  <contracts>
+    <contract kind="landTiles"><title>LANDMARK BUILDER</title><detail>Land three required tiles.</detail></contract>
+    <contract kind="collectShards"><title>SHARD SCOUT</title><detail>Collect five star shards.</detail></contract>
+    <contract kind="useNoBumper"><title>CLEAN ENGINE</title><detail>Finish a level without a bumper.</detail></contract>
+    <contract kind="rotatePrecisely"><title>MICRO PILOT</title><detail>Finish within the recommended turns.</detail></contract>
+    <contract kind="finishQuickly"><title>QUICK ORBIT</title><detail>Finish a level under thirty seconds.</detail></contract>
+    <contract kind="protectEscort"><title>SENTINEL</title><detail>Finish with the escort above 70 integrity.</detail></contract>
+    <contract kind="linkCombo"><title>CONSTELLATION LINK</title><detail>Create a four-step landing combo.</detail></contract>
+  </contracts>
+
+  <tutorial>
+    <step id="welcome"><title>WELCOME TO ORBIT</title><body>Mahjong Meteor is a puzzle about gravity, timing and tiny worlds.</body></step>
+    <step id="watch"><title>WATCH THE SKY</title><body>Tiles fall into the planet from above. You never drag a tile.</body></step>
+    <step id="rotate"><title>ROTATE THE PLANET</title><body>Swipe left or right, or tap the orbit buttons, to change gravity.</body></step>
+    <step id="target"><title>FIND THE TARGET</title><body>Guide the matching tile into its glowing target zone.</body></step>
+    <step id="finish"><title>YOU ARE READY</title><body>Every turn changes the whole world. Make each one count.</body></step>
+  </tutorial>
+
+  <difficulty-presets>
+    <preset id="story" label="STORY" explanation="The authored campaign curve."/>
+    <preset id="explorer" label="EXPLORER" explanation="A forgiving route for learning new mechanics."/>
+    <preset id="overdrive" label="OVERDRIVE" explanation="Small targets, faster motion and harsher hazards."/>
+  </difficulty-presets>
+
+  <mission-modifiers>
+    <modifier kind="rotationLimit"><title>TURN LIMIT</title><detail>Complete within the highlighted turn count.</detail></modifier>
+    <modifier kind="noFailure"><title>CLEAN RUN</title><detail>No tile may leave the playable ring.</detail></modifier>
+    <modifier kind="exactOrder"><title>IN ORDER</title><detail>Land the tiles in their arrival order.</detail></modifier>
+    <modifier kind="noBumper"><title>NO BOUNCE</title><detail>Leave every bumper untouched.</detail></modifier>
+    <modifier kind="gravityLock"><title>LOCKED AXIS</title><detail>Only two gravity directions are safe.</detail></modifier>
+    <modifier kind="doubleSpeed"><title>QUICK ORBIT</title><detail>The planet moves faster than usual.</detail></modifier>
+  </mission-modifiers>
+
+  <laboratory-terrain>
+    <terrain id="emptySphere">EMPTY SPHERE</terrain>
+    <terrain id="valleyPair">VALLEY PAIR</terrain>
+    <terrain id="tunnelLoop">TUNNEL LOOP</terrain>
+    <terrain id="bumperGarden">BUMPER GARDEN</terrain>
+    <terrain id="wellArray">WELL ARRAY</terrain>
+    <terrain id="movingMaze">MOVING MAZE</terrain>
+  </laboratory-terrain>
+</game-config>
